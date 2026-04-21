@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inspired Spitfire — Amanda Woodin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#hero" class="nav-logo">Inspired Spitfire</a>
+    <ul class="nav-links">
+      <li><a href="#services">What I Do</a></li>
+      <li><a href="#work">Proof of Work</a></li>
+      <li><a href="#case-studies">Case Studies</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#hire">Hire Me</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-grid"></div>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow">Amanda Woodin</p>
+      <h1 class="hero-name">
+        Inspired<br>
+        <span>Spitfire</span>
+      </h1>
+      <p class="hero-subhead">
+        <strong>AI Strategist.</strong> Brand Architect. <strong>Chaos Executed.</strong>
+      </p>
+      <a href="#hire" class="btn-primary">Let's Work Together</a>
+    </div>
+
+    <div class="scroll-cue">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- WHAT I DO -->
+  <section id="services">
+    <p class="section-label reveal">Services</p>
+    <h2 class="section-title reveal">What I Do</h2>
+
+    <div class="services-grid">
+
+      <div class="service-card reveal" style="--card-color: #ff2e88;">
+        <span class="service-icon">⚡</span>
+        <p class="service-number">01</p>
+        <h3 class="service-name">AEO/SEO &amp;<br>Web Optimization</h3>
+        <p class="service-desc">Answer Engine + Search Engine domination. I make you findable, rankable, and undeniable — in the AI era and beyond.</p>
+      </div>
+
+      <div class="service-card reveal" style="--card-color: #78e2da;">
+        <span class="service-icon">🎬</span>
+        <p class="service-number">02</p>
+        <h3 class="service-name">Branded Images<br>&amp; Video</h3>
+        <p class="service-desc">Visual storytelling that stops the scroll. High-impact photography and video that makes your brand impossible to forget.</p>
+      </div>
+
+      <div class="service-card reveal" style="--card-color: #b6ff00;">
+        <span class="service-icon">🤖</span>
+        <p class="service-number">03</p>
+        <h3 class="service-name">AI Education &amp;<br>Implementation</h3>
+        <p class="service-desc">I translate AI from intimidating to indispensable. Real tools, real workflows, zero jargon — for humans, not tech bros.</p>
+      </div>
+
+      <div class="service-card reveal" style="--card-color: #ff6f5c;">
+        <span class="service-icon">🧠</span>
+        <p class="service-number">04</p>
+        <h3 class="service-name">ADHD Execution<br>Strategy</h3>
+        <p class="service-desc">Systems built for brains that refuse to stay in a box. If you're brilliant and scattered, I'm the structure you've been missing.</p>
+      </div>
+
+      <div class="service-card reveal" style="--card-color: #8a2be2;">
+        <span class="service-icon">✦</span>
+        <p class="service-number">05</p>
+        <h3 class="service-name">Brand Building &amp;<br>Creative Direction</h3>
+        <p class="service-desc">From identity to execution. I build brands that have a heartbeat — bold enough to be remembered, sharp enough to convert.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROOF OF WORK -->
+  <section id="work">
+    <p class="section-label reveal">Portfolio</p>
+    <h2 class="section-title reveal">Branded Photo Shoot</h2>
+
+    <div class="marquee-wrap">
+
+      <!-- ROW 1: scrolls left → right -->
+      <div class="marquee-row scroll-right">
+        <!-- Set A -->
+        <div class="gallery-item" style="--overlay-color: #b6ff00;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/uais-newspaper.png" alt="Unfiltered AI Society newspaper" />
+          <div class="gallery-overlay"><span class="gallery-tag">AI Education</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #ff2e88;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/newspaper-box.png" alt="Newspaper editorial" />
+          <div class="gallery-overlay"><span class="gallery-tag">AI Education</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #78e2da;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/camera-over-one-eye.png" alt="Camera over one eye" />
+          <div class="gallery-overlay"><span class="gallery-tag">Brand Photography</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #ff6f5c;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/over-shoulder-camera-1.png" alt="Over the shoulder camera" />
+          <div class="gallery-overlay"><span class="gallery-tag">Brand Photography</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #8a2be2;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/white-boots-camera.png" alt="White boots camera shoot" />
+          <div class="gallery-overlay"><span class="gallery-tag">Brand Photography</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #ffeaab;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/pink-hat-1.png" alt="Pink hat editorial" />
+          <div class="gallery-overlay"><span class="gallery-tag">Hat Editorial</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #b6ff00;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/pink-hat-2.png" alt="Pink hat editorial 2" />
+          <div class="gallery-overlay"><span class="gallery-tag">Hat Editorial</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #ff2e88;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/pink-hat-yacht.png" alt="Pink hat on a yacht" />
+          <div class="gallery-overlay"><span class="gallery-tag">Lifestyle</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #78e2da;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/art-deco.png" alt="Art deco editorial" />
+          <div class="gallery-overlay"><span class="gallery-tag">Editorial</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #ff6f5c;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/editorial-brand-shoot-1.png" alt="Editorial brand shoot" />
+          <div class="gallery-overlay"><span class="gallery-tag">Editorial</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #8a2be2;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/editorial-brand-shoot-2.png" alt="Editorial brand shoot 2" />
+          <div class="gallery-overlay"><span class="gallery-tag">Editorial</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #ffeaab;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/editorial-brand-shoot-white-glasses.png" alt="Editorial brand shoot white glasses" />
+          <div class="gallery-overlay"><span class="gallery-tag">Editorial</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #b6ff00;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/white-glasses-and-gloves.png" alt="White glasses and gloves" />
+          <div class="gallery-overlay"><span class="gallery-tag">Brand Identity</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #ff2e88;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/hearts-and-flowers.png" alt="Hearts and flowers" />
+          <div class="gallery-overlay"><span class="gallery-tag">Brand Story</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #78e2da;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/rebel-biker-jacket.jpeg" alt="Rebel biker jacket" />
+          <div class="gallery-overlay"><span class="gallery-tag">Brand Story</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #ff6f5c;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/retro-rebel-motorcycle.jpeg" alt="Retro rebel on motorcycle" />
+          <div class="gallery-overlay"><span class="gallery-tag">Brand Story</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #8a2be2;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/record-store.png" alt="Record store editorial" />
+          <div class="gallery-overlay"><span class="gallery-tag">Lifestyle</span></div>
+        </div>
+        <!-- Set B (duplicate for seamless loop) -->
+        <div class="gallery-item" style="--overlay-color: #b6ff00;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/uais-newspaper.png" alt="Unfiltered AI Society newspaper" />
+          <div class="gallery-overlay"><span class="gallery-tag">AI Education</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #ff2e88;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/newspaper-box.png" alt="Newspaper editorial" />
+          <div class="gallery-overlay"><span class="gallery-tag">AI Education</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #78e2da;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/camera-over-one-eye.png" alt="Camera over one eye" />
+          <div class="gallery-overlay"><span class="gallery-tag">Brand Photography</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #ff6f5c;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/over-shoulder-camera-1.png" alt="Over the shoulder camera" />
+          <div class="gallery-overlay"><span class="gallery-tag">Brand Photography</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #8a2be2;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/white-boots-camera.png" alt="White boots camera shoot" />
+          <div class="gallery-overlay"><span class="gallery-tag">Brand Photography</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #ffeaab;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/pink-hat-1.png" alt="Pink hat editorial" />
+          <div class="gallery-overlay"><span class="gallery-tag">Hat Editorial</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #b6ff00;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/pink-hat-2.png" alt="Pink hat editorial 2" />
+          <div class="gallery-overlay"><span class="gallery-tag">Hat Editorial</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #ff2e88;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/pink-hat-yacht.png" alt="Pink hat on a yacht" />
+          <div class="gallery-overlay"><span class="gallery-tag">Lifestyle</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #78e2da;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/art-deco.png" alt="Art deco editorial" />
+          <div class="gallery-overlay"><span class="gallery-tag">Editorial</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #ff6f5c;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/editorial-brand-shoot-1.png" alt="Editorial brand shoot" />
+          <div class="gallery-overlay"><span class="gallery-tag">Editorial</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #8a2be2;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/editorial-brand-shoot-2.png" alt="Editorial brand shoot 2" />
+          <div class="gallery-overlay"><span class="gallery-tag">Editorial</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #ffeaab;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/editorial-brand-shoot-white-glasses.png" alt="Editorial brand shoot white glasses" />
+          <div class="gallery-overlay"><span class="gallery-tag">Editorial</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #b6ff00;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/white-glasses-and-gloves.png" alt="White glasses and gloves" />
+          <div class="gallery-overlay"><span class="gallery-tag">Brand Identity</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #ff2e88;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/hearts-and-flowers.png" alt="Hearts and flowers" />
+          <div class="gallery-overlay"><span class="gallery-tag">Brand Story</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #78e2da;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/rebel-biker-jacket.jpeg" alt="Rebel biker jacket" />
+          <div class="gallery-overlay"><span class="gallery-tag">Brand Story</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #ff6f5c;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/retro-rebel-motorcycle.jpeg" alt="Retro rebel on motorcycle" />
+          <div class="gallery-overlay"><span class="gallery-tag">Brand Story</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #8a2be2;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/record-store.png" alt="Record store editorial" />
+          <div class="gallery-overlay"><span class="gallery-tag">Lifestyle</span></div>
+        </div>
+      </div>
+
+      <!-- ROW 2: scrolls right → left -->
+      <div class="marquee-row scroll-left">
+        <!-- Set A -->
+        <div class="gallery-item" style="--overlay-color: #b6ff00;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/coke-bottle.png" alt="Retro Coca-Cola pin-up" />
+          <div class="gallery-overlay"><span class="gallery-tag">Retro Vibes</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #ff2e88;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/trunk.png" alt="Vintage car trunk" />
+          <div class="gallery-overlay"><span class="gallery-tag">Retro Vibes</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #78e2da;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/car-1.png" alt="Vintage car" />
+          <div class="gallery-overlay"><span class="gallery-tag">Retro Vibes</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #b6ff00;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/retro-laundry-skates.png" alt="Retro laundry skates" />
+          <div class="gallery-overlay"><span class="gallery-tag">Retro Vibes</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #ff2e88;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/spicy-hat.png" alt="SPICY hat casual" />
+          <div class="gallery-overlay"><span class="gallery-tag">Bold &amp; Unfiltered</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #78e2da;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/glitter-lipgloss.png" alt="Glitter lipgloss glam" />
+          <div class="gallery-overlay"><span class="gallery-tag">Bold &amp; Unfiltered</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #ff6f5c;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/color-block-coat.png" alt="Color block coat" />
+          <div class="gallery-overlay"><span class="gallery-tag">Fashion Editorial</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #8a2be2;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/color-block-dress.png" alt="Color block dress" />
+          <div class="gallery-overlay"><span class="gallery-tag">Fashion Editorial</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #ffeaab;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/dress-front.png" alt="Dress front" />
+          <div class="gallery-overlay"><span class="gallery-tag">Product Design</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #b6ff00;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/purse-front.png" alt="Purse front" />
+          <div class="gallery-overlay"><span class="gallery-tag">Product Design</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #ff2e88;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/purse-side.png" alt="Purse side" />
+          <div class="gallery-overlay"><span class="gallery-tag">Product Design</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #78e2da;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/purse-glasses-brand-shoot-1.png" alt="Purse and glasses brand shoot" />
+          <div class="gallery-overlay"><span class="gallery-tag">Product Design</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #ff6f5c;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/purse-glasses-brand-shoot-2.png" alt="Purse and glasses brand shoot 2" />
+          <div class="gallery-overlay"><span class="gallery-tag">Product Design</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #8a2be2;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/sunglasses-product.png" alt="Sunglasses product sheet" />
+          <div class="gallery-overlay"><span class="gallery-tag">Product Design</span></div>
+        </div>
+        <!-- Set B (duplicate for seamless loop) -->
+        <div class="gallery-item" style="--overlay-color: #b6ff00;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/coke-bottle.png" alt="Retro Coca-Cola pin-up" />
+          <div class="gallery-overlay"><span class="gallery-tag">Retro Vibes</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #ff2e88;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/trunk.png" alt="Vintage car trunk" />
+          <div class="gallery-overlay"><span class="gallery-tag">Retro Vibes</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #78e2da;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/car-1.png" alt="Vintage car" />
+          <div class="gallery-overlay"><span class="gallery-tag">Retro Vibes</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #b6ff00;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/retro-laundry-skates.png" alt="Retro laundry skates" />
+          <div class="gallery-overlay"><span class="gallery-tag">Retro Vibes</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #ff2e88;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/spicy-hat.png" alt="SPICY hat casual" />
+          <div class="gallery-overlay"><span class="gallery-tag">Bold &amp; Unfiltered</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #78e2da;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/glitter-lipgloss.png" alt="Glitter lipgloss glam" />
+          <div class="gallery-overlay"><span class="gallery-tag">Bold &amp; Unfiltered</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #ff6f5c;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/color-block-coat.png" alt="Color block coat" />
+          <div class="gallery-overlay"><span class="gallery-tag">Fashion Editorial</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #8a2be2;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/color-block-dress.png" alt="Color block dress" />
+          <div class="gallery-overlay"><span class="gallery-tag">Fashion Editorial</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #ffeaab;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/dress-front.png" alt="Dress front" />
+          <div class="gallery-overlay"><span class="gallery-tag">Product Design</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #b6ff00;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/purse-front.png" alt="Purse front" />
+          <div class="gallery-overlay"><span class="gallery-tag">Product Design</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #ff2e88;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/purse-side.png" alt="Purse side" />
+          <div class="gallery-overlay"><span class="gallery-tag">Product Design</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #78e2da;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/purse-glasses-brand-shoot-1.png" alt="Purse and glasses brand shoot" />
+          <div class="gallery-overlay"><span class="gallery-tag">Product Design</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #ff6f5c;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/purse-glasses-brand-shoot-2.png" alt="Purse and glasses brand shoot 2" />
+          <div class="gallery-overlay"><span class="gallery-tag">Product Design</span></div>
+        </div>
+        <div class="gallery-item" style="--overlay-color: #8a2be2;" onclick="openLightbox(this)">
+          <img src="/images/Branded%20Photo%20Shoot/sunglasses-product.png" alt="Sunglasses product sheet" />
+          <div class="gallery-overlay"><span class="gallery-tag">Product Design</span></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CASE STUDIES -->
+  <section id="case-studies">
+    <p class="section-label reveal">Client Work</p>
+    <h2 class="section-title reveal">Case Studies</h2>
+
+    <div class="case-grid">
+
+      <a class="case-card reveal" href="/case-studies/falcon/" style="--card-color: #b6ff00;">
+        <div class="case-card-img">
+          <img src="/case-studies/falcon/falcon-hero-image-ready-to-leap-web-layout-inspired-spitfire.png" alt="Falcon Skydiving" />
+        </div>
+        <div class="case-card-body">
+          <span class="case-card-tag">Web Redesign &middot; Conversion Strategy</span>
+          <h3 class="case-card-title">Falcon Skydiving</h3>
+          <p class="case-card-desc">Reframing a homepage from informational to transformational to remove hesitation and drive bookings.</p>
+          <span class="case-card-cta">Read Case Study &rarr;</span>
+        </div>
+      </a>
+
+      <a class="case-card reveal" href="/case-studies/mid-america/" style="--card-color: #ff2e88;">
+        <div class="case-card-img">
+          <img src="/case-studies/mid-america/4 - Redesigned Logo System.png" alt="Mid America Excavating LLC" />
+        </div>
+        <div class="case-card-body">
+          <span class="case-card-tag">Brand Identity &middot; Logo System</span>
+          <h3 class="case-card-title">Mid America Excavating</h3>
+          <p class="case-card-desc">From a generic contractor badge to a bold, scalable identity built to be recognized at a distance.</p>
+          <span class="case-card-cta">Read Case Study &rarr;</span>
+        </div>
+      </a>
+
+      <a class="case-card reveal" href="/case-studies/veterans/" style="--card-color: #78e2da;">
+        <div class="case-card-img">
+          <img src="/case-studies/veterans/before-and-after-logo.png" alt="Veterans Listening Post" />
+        </div>
+        <div class="case-card-body">
+          <span class="case-card-tag">Brand Identity &middot; Mission-Driven</span>
+          <h3 class="case-card-title">Veterans Listening Post</h3>
+          <p class="case-card-desc">Trading a busy badge for a clear, credible identity that earns trust the moment you see it.</p>
+          <span class="case-card-cta">Read Case Study &rarr;</span>
+        </div>
+      </a>
+
+      <a class="case-card reveal" href="/case-studies/good-woodin/" style="--card-color: #b6ff00;">
+        <div class="case-card-img">
+          <img src="/case-studies/good-woodin/Vision Board Real World Examples.png" alt="Good Woodin Co" />
+        </div>
+        <div class="case-card-body">
+          <span class="case-card-tag">Brand Identity &middot; Website &middot; 24-Hour Build with Claude Code</span>
+          <h3 class="case-card-title">Good Woodin Co</h3>
+          <p class="case-card-desc">From Facebook Marketplace to a real brand in 24 hours. The work was always solid. The brand just finally caught up.</p>
+          <span class="case-card-cta">Read Case Study &rarr;</span>
+        </div>
+      </a>
+
+      <a class="case-card reveal" href="/ai-portfolio/" style="--card-color: #ff2e88;">
+        <div class="case-card-img">
+          <img src="/ai-portfolio/13.%20Scroll-Past-This-Inspired-Spitfire.png" alt="AI Portfolio" />
+        </div>
+        <div class="case-card-body">
+          <span class="case-card-tag">AI Image Direction &middot; Concepts</span>
+          <h3 class="case-card-title">AI Portfolio</h3>
+          <p class="case-card-desc">Selected AI-generated brand visuals, product concepts, and editorial direction.</p>
+          <span class="case-card-cta">View Portfolio &rarr;</span>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="about-grid">
+
+      <div class="about-image-wrap reveal">
+        <div class="about-badge">AI Strategist</div>
+        <img src="/images/Inspired-Spitfire-Headshot.png" alt="Amanda Woodin — Inspired Spitfire" />
+      </div>
+
+      <div class="about-copy">
+        <p class="section-label reveal">The Person</p>
+        <h2 class="section-title reveal">Who's Behind<br>The Brand</h2>
+        <p class="about-text reveal">
+          I build brands, <em>break algorithms</em>, and teach AI to humans who think in <strong>seventeen browser tabs at once</strong>. No corporate polish. Just results.
+        </p>
+        <p class="about-text reveal">
+          I'm the <strong>AI Strategist and Brand Architect</strong> your business needed yesterday — the one who speaks fluent ADHD, thrives in creative chaos, and turns every half-baked idea into <em>finished projects</em>.
+        </p>
+        <p class="about-text reveal">
+          Unfiltered. <strong>Unapologetic.</strong> Unmistakably effective.
+        </p>
+        <div class="about-stats reveal">
+          <div class="stat-block">
+            <span class="stat-number">5+</span>
+            <span class="stat-label">Years in AI Strategy</span>
+          </div>
+          <div class="stat-block">
+            <span class="stat-number">100s</span>
+            <span class="stat-label">Brands Built</span>
+          </div>
+          <div class="stat-block">
+            <span class="stat-number">0</span>
+            <span class="stat-label">Templates Used</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- HIRE ME -->
+  <section id="hire">
+    <div class="hire-bg-glow"></div>
+    <div class="hire-scan-lines"></div>
+
+    <p class="section-label reveal">Ready?</p>
+    <h2 class="section-title reveal">Hire Me</h2>
+    <p class="hire-tagline reveal">Be Bold. Strike First.</p>
+
+    <div class="hire-contact reveal">
+      <a href="#" class="email-link" onclick="openContactForm(); return false;">
+        sherebels@inspiredspitfire.com
+      </a>
+      <br />
+      <a href="#" class="btn-primary" onclick="openContactForm(); return false;">
+        Send the Email
+      </a>
+      <p class="hire-note">No forms. No gatekeepers. Just go.</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <span class="footer-logo">Inspired Spitfire</span>
+    <span class="footer-copy">&copy; 2026 Amanda Woodin. All rights reserved.</span>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <span class="lightbox-close" onclick="closeLightbox()">✕</span>
+    <img id="lightbox-img" src="" alt="" />
+  </div>
+
+  <!-- CONTACT FORM MODAL -->
+  <div class="contact-modal" id="contact-modal">
+    <div class="contact-modal-backdrop" onclick="closeContactForm()"></div>
+    <div class="contact-modal-content">
+      <span class="contact-modal-close" onclick="closeContactForm()">&times;</span>
+      <h3 class="contact-modal-title">Let's Work Together</h3>
+      <p class="contact-modal-sub">Drop your details. I'll be in touch.</p>
+      <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" onsubmit="handleSubmit(event)">
+        <input type="hidden" name="form-name" value="contact" />
+        <p class="hidden-field"><label>Don't fill this out: <input name="bot-field" /></label></p>
+        <div class="form-group">
+          <input type="text" name="name" placeholder="Your Name" required />
+        </div>
+        <div class="form-group">
+          <input type="email" name="email" placeholder="Your Email" required />
+        </div>
+        <div class="form-group">
+          <textarea name="message" rows="4" placeholder="What do you need?" required></textarea>
+        </div>
+        <button type="submit" class="btn-primary form-submit">Send It</button>
+      </form>
+      <div class="form-success" id="form-success">
+        <p>Message sent. Talk soon.</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // ── Scroll reveal ──────────────────────────────────────────
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry, i) => {
+        if (entry.isIntersecting) {
+          setTimeout(() => entry.target.classList.add('visible'), i * 60);
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+
+    reveals.forEach(el => observer.observe(el));
+
+    // ── Lightbox ───────────────────────────────────────────────
+    function openLightbox(item) {
+      const img = item.querySelector('img');
+      document.getElementById('lightbox-img').src = img.src;
+      document.getElementById('lightbox-img').alt = img.alt;
+      document.getElementById('lightbox').classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') { closeLightbox(); closeContactForm(); }
+    });
+
+    // ── Contact Form ─────────────────────────────────────────
+    function openContactForm() {
+      document.getElementById('contact-modal').classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeContactForm() {
+      document.getElementById('contact-modal').classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    function handleSubmit(e) {
+      e.preventDefault();
+      const form = e.target;
+      fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams(new FormData(form)).toString()
+      }).then(() => {
+        form.style.display = 'none';
+        document.getElementById('form-success').style.display = 'block';
+      }).catch(() => {
+        alert('Something went wrong. Email sherebels@inspiredspitfire.com directly.');
+      });
+    }
+
+    // ── Nav active state ──────────────────────────────────────
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-links a');
+
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(s => {
+        if (window.scrollY >= s.offsetTop - 200) current = s.id;
+      });
+      navLinks.forEach(a => {
+        a.style.color = a.getAttribute('href') === `#${current}` ? 'var(--pink)' : '';
+        a.style.textShadow = a.getAttribute('href') === `#${current}` ? '0 0 12px var(--pink)' : '';
+        a.style.opacity = a.getAttribute('href') === `#${current}` ? '1' : '';
+      });
+    }, { passive: true });
+  </script>
+</body>
+</html>

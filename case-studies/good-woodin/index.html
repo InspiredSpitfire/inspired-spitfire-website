@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Good Woodin Co — Case Study | Inspired Spitfire</title>
+  <meta name="description" content="Good Woodin Co — from Facebook Marketplace to a full brand identity and conversion-focused website in 24 hours. Case study by Inspired Spitfire." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <style>
+    :root {
+      --accent: #b6ff00;
+      --eyebrow-color: #b6ff00;
+      --title-color: #ff2e88;
+      --title-glow: rgba(255,46,136,0.35);
+    }
+
+    .case-section-label {
+      color: #78e2da;
+      text-shadow: 0 0 10px #78e2da;
+    }
+
+    /* ── Before / After Slider ─────────────────────────── */
+    .ba-slider {
+      position: relative;
+      width: 100%;
+      overflow: hidden;
+      cursor: col-resize;
+      border: 1px solid rgba(255,255,255,0.08);
+      box-shadow: 0 30px 60px rgba(0,0,0,0.5), 0 0 80px rgba(182,255,0,0.05);
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    .ba-slider img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .ba-after {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+    }
+
+    .ba-after img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .ba-handle {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 3px;
+      background: var(--accent);
+      box-shadow: 0 0 16px var(--accent), 0 0 40px rgba(182,255,0,0.3);
+      z-index: 3;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    .ba-handle::before,
+    .ba-handle::after {
+      content: '';
+      position: absolute;
+      top: 50%;
+      width: 0;
+      height: 0;
+      border-style: solid;
+    }
+
+    .ba-handle::before {
+      left: -14px;
+      transform: translateY(-50%);
+      border-width: 8px 10px 8px 0;
+      border-color: transparent var(--accent) transparent transparent;
+    }
+
+    .ba-handle::after {
+      right: -14px;
+      transform: translateY(-50%);
+      border-width: 8px 0 8px 10px;
+      border-color: transparent transparent transparent var(--accent);
+    }
+
+    .ba-label {
+      position: absolute;
+      bottom: 1rem;
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.65rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.7);
+      background: rgba(0,0,0,0.6);
+      backdrop-filter: blur(8px);
+      padding: 0.4rem 0.8rem;
+      z-index: 2;
+    }
+
+    .ba-label-before { left: 1rem; }
+    .ba-label-after { right: 1rem; }
+
+    /* ── Scroll reveal for case study sections ──────── */
+    .cs-reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .cs-reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="/" class="nav-logo">Inspired Spitfire</a>
+    <ul class="nav-links">
+      <li><a href="/#services">What I Do</a></li>
+      <li><a href="/#work">Proof of Work</a></li>
+      <li><a href="/#case-studies">Case Studies</a></li>
+      <li><a href="/#about">About</a></li>
+      <li><a href="/#hire">Hire Me</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="case-hero">
+    <div class="case-hero-inner">
+      <a href="/#case-studies" class="case-back">&larr; All Case Studies</a>
+      <p class="case-eyebrow">Case Study 04</p>
+      <h1 class="case-title">Good<br>Woodin Co</h1>
+      <p class="case-subtitle">From Facebook Marketplace to a Real Brand in 24 Hours</p>
+      <div class="case-meta">
+        <div class="case-meta-item">
+          <span class="case-meta-label">Project</span>
+          <span class="case-meta-value">Full Brand Build</span>
+        </div>
+        <div class="case-meta-item">
+          <span class="case-meta-label">Discipline</span>
+          <span class="case-meta-value">Brand Identity + Web</span>
+        </div>
+        <div class="case-meta-item">
+          <span class="case-meta-label">Timeline</span>
+          <span class="case-meta-value">24 Hours</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BODY -->
+  <article class="case-body">
+    <div class="case-body-inner">
+
+      <!-- HERO IMAGE -->
+      <div class="case-image cs-reveal">
+        <img src="Vision Board Real World Examples.png" alt="Good Woodin Co — Vision Board" />
+      </div>
+
+      <!-- INTRO -->
+      <section class="case-section cs-reveal">
+        <p class="case-section-label">Overview</p>
+        <h2>The Work Was Always Solid</h2>
+        <p>The work was always solid. The brand just finally caught up.</p>
+        <p>24 hours ago, this business didn&rsquo;t exist as a brand.</p>
+        <p>No name. No logo. No website. No system.</p>
+        <p>Just Facebook Marketplace listings doing all the heavy lifting&hellip; and getting asked the same question over and over:</p>
+        <div class="case-pullquote">
+          &ldquo;Do you have a website?&rdquo;
+        </div>
+      </section>
+
+      <!-- BEFORE / AFTER SLIDER -->
+      <section class="case-section cs-reveal">
+        <p class="case-section-label">Before vs After</p>
+        <h2>From Marketplace to Brand</h2>
+      </section>
+
+      <div class="cs-reveal" style="margin-bottom: 1.2rem;">
+        <div class="ba-slider" id="ba-slider">
+          <img src="FB Market Original Listings.png" alt="Before — Facebook Marketplace listings" />
+          <div class="ba-after" id="ba-after">
+            <img src="New Website 1.png" alt="After — Good Woodin Co website" />
+          </div>
+          <div class="ba-handle" id="ba-handle"></div>
+          <span class="ba-label ba-label-before">Before</span>
+          <span class="ba-label ba-label-after">After</span>
+        </div>
+        <span class="case-image-caption">From &ldquo;message for details&rdquo; to a business people trust instantly.</span>
+      </div>
+
+      <!-- PROBLEM -->
+      <section class="case-section cs-reveal">
+        <p class="case-section-label">The Problem</p>
+        <h2>Attention Without Authority</h2>
+        <p>Marketplace brings attention. It does not build trust.</p>
+        <p>There was no authority. No consistency. Nowhere to send people when they were ready to buy.</p>
+        <p>Good work was getting buried under bad presentation.</p>
+      </section>
+
+      <!-- BRAND BUILD -->
+      <div class="case-image cs-reveal">
+        <img src="Good Woodin Co Brand Board.png" alt="Good Woodin Co — Brand Board" />
+      </div>
+
+      <section class="case-section cs-reveal">
+        <p class="case-section-label">The Brand Build</p>
+        <h2>Built From Scratch in Under 24 Hours</h2>
+        <ul>
+          <li>Full logo system</li>
+          <li>Color palette + typography</li>
+          <li>Icon system</li>
+          <li>Business cards</li>
+          <li>Website + blog</li>
+        </ul>
+        <p>Same business. Completely different presence.</p>
+      </section>
+
+      <!-- STRATEGY -->
+      <div class="case-image cs-reveal">
+        <img src="Website Vision from Brand Board.png" alt="Good Woodin Co — Website Vision" />
+      </div>
+
+      <section class="case-section cs-reveal">
+        <p class="case-section-label">The Strategy</p>
+        <h2>Established. Not Experimental.</h2>
+        <p>Make it feel established. Not experimental.</p>
+        <p>Make it feel premium. Not overpriced.</p>
+        <p>Make it convert. Not just exist.</p>
+      </section>
+
+      <!-- WEBSITE SECTION 1 -->
+      <div class="case-image cs-reveal">
+        <img src="New Website 1.png" alt="Good Woodin Co — Homepage" />
+      </div>
+
+      <section class="case-section cs-reveal">
+        <p class="case-section-label">The Website</p>
+        <h2>A Homepage That Closes the Gap</h2>
+        <p>Turns curiosity into action without making people think too hard.</p>
+      </section>
+
+      <!-- WEBSITE SECTION 2 -->
+      <div class="case-image cs-reveal">
+        <img src="New Website 2.png" alt="Good Woodin Co — Proof Over Promises" />
+      </div>
+
+      <section class="case-section cs-reveal">
+        <p class="case-section-label">Credibility</p>
+        <h2>Proof Over Promises</h2>
+        <p>Process, projects, and credibility layered in without overwhelming the user.</p>
+      </section>
+
+      <!-- WEBSITE SECTION 3 -->
+      <div class="case-image cs-reveal">
+        <img src="New Website 3.png" alt="Good Woodin Co — SEO + AEO" />
+      </div>
+
+      <section class="case-section cs-reveal">
+        <p class="case-section-label">Discovery</p>
+        <h2>Built for Search + AI Discovery</h2>
+        <p>Structured for AEO, SEO, and real human questions.</p>
+      </section>
+
+      <!-- WEBSITE SECTION 4 -->
+      <div class="case-image cs-reveal">
+        <img src="New Website 4.png" alt="Good Woodin Co — Conversion" />
+      </div>
+
+      <section class="case-section cs-reveal">
+        <p class="case-section-label">Conversion</p>
+        <h2>Designed to Convert</h2>
+        <p>No friction. No confusion. Just a clear path to get a quote.</p>
+      </section>
+
+      <!-- RESULTS -->
+      <section class="case-section cs-reveal">
+        <p class="case-section-label">Outcome</p>
+        <h2>The Result</h2>
+        <ul>
+          <li>No brand &rarr; Full identity system</li>
+          <li>No website &rarr; Conversion-focused experience</li>
+          <li>No positioning &rarr; Premium perception</li>
+        </ul>
+        <div class="case-pullquote">
+          Same craftsmanship. Completely different business.
+        </div>
+      </section>
+
+      <div class="case-takeaway cs-reveal">
+        <span class="case-takeaway-label">Key Takeaway</span>
+        <p class="case-takeaway-text">The work was always there. The brand just finally caught up.<br>Good work deserves to be seen. <strong>Great branding makes sure it is.</strong></p>
+      </div>
+
+    </div>
+  </article>
+
+  <!-- FOOTER -->
+  <footer>
+    <span class="footer-logo">Inspired Spitfire</span>
+    <span class="footer-copy">&copy; 2026 Amanda Woodin. All rights reserved.</span>
+  </footer>
+
+  <script>
+    // ── Scroll reveal ──────────────────────────────────────────
+    const reveals = document.querySelectorAll('.cs-reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry, i) => {
+        if (entry.isIntersecting) {
+          setTimeout(() => entry.target.classList.add('visible'), i * 60);
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+
+    reveals.forEach(el => observer.observe(el));
+
+    // ── Before / After Slider ──────────────────────────────────
+    (function() {
+      const slider = document.getElementById('ba-slider');
+      const afterWrap = document.getElementById('ba-after');
+      const handle = document.getElementById('ba-handle');
+      let dragging = false;
+
+      function setPosition(x) {
+        const rect = slider.getBoundingClientRect();
+        let pct = ((x - rect.left) / rect.width) * 100;
+        pct = Math.max(0, Math.min(100, pct));
+        afterWrap.style.clipPath = 'inset(0 0 0 ' + pct + '%)';
+        handle.style.left = pct + '%';
+      }
+
+      // Init at 50%
+      afterWrap.style.clipPath = 'inset(0 0 0 50%)';
+      handle.style.left = '50%';
+
+      slider.addEventListener('mousedown', function(e) {
+        dragging = true;
+        setPosition(e.clientX);
+      });
+
+      window.addEventListener('mousemove', function(e) {
+        if (!dragging) return;
+        e.preventDefault();
+        setPosition(e.clientX);
+      });
+
+      window.addEventListener('mouseup', function() {
+        dragging = false;
+      });
+
+      // Touch support
+      slider.addEventListener('touchstart', function(e) {
+        dragging = true;
+        setPosition(e.touches[0].clientX);
+      }, { passive: true });
+
+      window.addEventListener('touchmove', function(e) {
+        if (!dragging) return;
+        setPosition(e.touches[0].clientX);
+      }, { passive: true });
+
+      window.addEventListener('touchend', function() {
+        dragging = false;
+      });
+    })();
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Portfolio | Inspired Spitfire</title>
+  <meta name="description" content="Selected AI-generated brand visuals, product concepts, and editorial direction by Inspired Spitfire." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <style>
+    :root {
+      --accent: #ff2e88;
+      --eyebrow-color: #ff2e88;
+      --title-color: #ff2e88;
+      --title-glow: rgba(255,46,136,0.35);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="/" class="nav-logo">Inspired Spitfire</a>
+    <ul class="nav-links">
+      <li><a href="/#services">What I Do</a></li>
+      <li><a href="/#work">Proof of Work</a></li>
+      <li><a href="/#case-studies">Case Studies</a></li>
+      <li><a href="/#about">About</a></li>
+      <li><a href="/#hire">Hire Me</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="case-hero">
+    <div class="case-hero-inner">
+      <a href="/#case-studies" class="case-back">&larr; All Case Studies</a>
+      <p class="case-eyebrow">Portfolio</p>
+      <h1 class="case-title" style="color: #ff2e88; text-shadow: 0 0 40px rgba(255,46,136,0.5), 0 0 80px rgba(255,46,136,0.25);">AI Portfolio</h1>
+      <p class="case-subtitle">Selected AI-generated brand visuals, product concepts, and editorial direction. A growing body of work &mdash; more coming soon.</p>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <article class="case-body">
+    <div class="ai-grid">
+
+      <div class="ai-item" onclick="openLightbox(this)">
+        <img src="1.%20Bracelets-1-Inspired-Spitfire.png" alt="Bohemian jewelry — ecommerce layout" />
+      </div>
+
+      <div class="ai-item" onclick="openLightbox(this)">
+        <img src="2.%20Bracelets-2-Inspired-Spitfire.png" alt="Bohemian jewelry brand — editorial ad" />
+      </div>
+
+      <div class="ai-item" onclick="openLightbox(this)">
+        <img src="3.%20Rebel-Mens-Wear-Inspired-Spitfire.png" alt="Men's fashion — ecommerce experience" />
+      </div>
+
+      <div class="ai-item" onclick="openLightbox(this)">
+        <img src="4.%20Watch-Inspired-Spitfire.png" alt="Luxury watch — product page" />
+      </div>
+
+      <div class="ai-item" onclick="openLightbox(this)">
+        <img src="5.%20High-Heels%20Product-Image-Inspired-Spitfire.png" alt="Luxury product — editorial campaign" />
+      </div>
+
+      <div class="ai-item" onclick="openLightbox(this)">
+        <img src="6.%20Benefits-Social%20Media-Post-inspired-Spitfire.png" alt="Benefits platform — social campaign" />
+      </div>
+
+      <div class="ai-item" onclick="openLightbox(this)">
+        <img src="7.%20Logo-Designs-2-Inspired-Spitfire.png" alt="Brand identity variations" />
+      </div>
+
+      <div class="ai-item" onclick="openLightbox(this)">
+        <img src="8.%20Logo-Designs-1-Inspired-Spitfire.png" alt="Logo system collection" />
+      </div>
+
+      <div class="ai-item" onclick="openLightbox(this)">
+        <img src="9.%20Education-Leaders-1-Inspired-Spitfire.png" alt="Education platform — homepage design" />
+      </div>
+
+      <div class="ai-item" onclick="openLightbox(this)">
+        <img src="10.%20Education-Leaders-2-Inspired-Spitfire.png" alt="Education platform — alternate layout" />
+      </div>
+
+      <div class="ai-item" onclick="openLightbox(this)">
+        <img src="11.%20Luxury-Getaway-Inspired-Spitfire.png" alt="Luxury travel — landing page" />
+      </div>
+
+      <div class="ai-item" onclick="openLightbox(this)">
+        <img src="12.%20Tech-Ad-Inspired-Spitfire.png" alt="Tech brand — advertising concept" />
+      </div>
+
+      <div class="ai-item" onclick="openLightbox(this)">
+        <img src="13.%20Scroll-Past-This-Inspired-Spitfire.png" alt="Scroll-stopping social creative" />
+      </div>
+
+    </div>
+  </article>
+
+  <!-- FOOTER -->
+  <footer>
+    <span class="footer-logo">Inspired Spitfire</span>
+    <span class="footer-copy">&copy; 2026 Amanda Woodin. All rights reserved.</span>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+    <img id="lightbox-img" src="" alt="" />
+  </div>
+
+  <script>
+    function openLightbox(item) {
+      const img = item.querySelector('img');
+      document.getElementById('lightbox-img').src = img.src;
+      document.getElementById('lightbox-img').alt = img.alt;
+      document.getElementById('lightbox').classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.remove('open');
+      document.body.style.overflow = '';
+    }
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') closeLightbox();
+    });
+  </script>
+</body>
+</html>
