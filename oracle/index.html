@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brain-State Oracle — Inspired Spitfire</title>
+<meta name="description" content="Pick a card. Find out which of the four ADHD brain states you are running on today, which Claude model matches it, and what the oracle says you should do about it. AI the ADHD Way™.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Brain-State Oracle">
+<meta property="og:description" content="Feral, Froggy, Foggy or Fried? Pick a card and find out which brain you are running on today, and which AI to hand it to.">
+<meta property="og:url" content="https://inspiredspitfire.com/oracle/">
+<meta property="og:image" content="https://inspiredspitfire.com/images/oracle/og.png">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gugi&family=Archivo:wght@400;600;800&family=Permanent+Marker&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="/images/home/logo.png">
+<link rel="stylesheet" href="/home.css">
+<link rel="stylesheet" href="/oracle/oracle.css">
+</head>
+<body>
+
+<!-- NAV -->
+<header class="site-header">
+  <nav class="nav wrap" id="nav" aria-label="Primary">
+    <a href="/" class="nav-logo"><img src="/images/home/logo.png" alt="Inspired Spitfire" width="445" height="193"></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Menu"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="/#services">What I Do</a></li>
+      <li><a href="/#adhd" class="ice">AI the ADHD Way™</a></li>
+      <li><a href="/#work">Work</a></li>
+      <li><a href="/#blog">Blog</a></li>
+      <li><a href="/#about">About</a></li>
+    </ul>
+    <a href="/#hire" class="btn btn-pink nav-cta"><span>Hire Me</span></a>
+  </nav>
+</header>
+
+<main class="oracle" id="top">
+  <svg class="splat splat-ice" aria-hidden="true" viewBox="0 0 200 200"><g fill="#00ffda"><circle cx="110" cy="100" r="54"/><circle cx="40" cy="60" r="12"/><circle cx="170" cy="40" r="8"/><circle cx="60" cy="160" r="6"/><circle cx="180" cy="150" r="5"/><circle cx="20" cy="120" r="3"/></g></svg>
+  <svg class="splat splat-purple" aria-hidden="true" viewBox="0 0 200 200"><g fill="#7129ff"><circle cx="100" cy="100" r="64"/><circle cx="30" cy="60" r="10"/><circle cx="175" cy="70" r="8"/><circle cx="50" cy="170" r="6"/></g></svg>
+
+  <!-- INTRO -->
+  <section class="oracle-intro wrap">
+    <p class="label eyebrow">AI the ADHD Way™ · A fortune toy</p>
+    <h1 class="display">The Brain-State<br><span class="hot">Oracle</span></h1>
+    <p class="oracle-lede">Four brain states. Four cards. One of them knows exactly what kind of day you're having. <span class="marker">Pick a card.</span> No crystal ball required, the ball was never the point.</p>
+  </section>
+
+  <!-- CARD STACK -->
+  <section class="deck-zone" aria-labelledby="deck-heading">
+    <h2 id="deck-heading" class="visually-hidden">Pick a card</h2>
+    <p class="deck-hint label" id="deck-hint" aria-live="polite">Hover to peek. Click to flip.</p>
+    <div class="deck" id="deck" role="group" aria-label="Four face-down oracle cards"></div>
+  </section>
+
+  <!-- RESULT -->
+  <section class="result wrap" id="result" hidden aria-live="polite">
+    <article class="result-card" id="result-card">
+      <span class="sticker result-sticker" id="result-sticker">Today's brain</span>
+      <p class="label result-kicker">The oracle says you are</p>
+      <h2 class="display result-state" id="result-state">Feral</h2>
+      <p class="result-mood" id="result-mood">Hyperfocused. Electric.</p>
+      <p class="result-fortune" id="result-fortune"><span></span><span></span></p>
+      <div class="result-route">
+        <div>
+          <p class="label">Your Claude today</p>
+          <p class="display result-model" id="result-model">Fable</p>
+        </div>
+        <div>
+          <p class="label">How you ask</p>
+          <p class="display result-ask" id="result-ask">Build it.</p>
+          <p class="result-door" id="result-door">Claude Code, its own door.</p>
+        </div>
+      </div>
+    </article>
+
+    <div class="share-row" aria-label="Share your result">
+      <button type="button" class="btn btn-outline" id="share-btn"><span>Share</span></button>
+      <button type="button" class="btn btn-outline" id="copy-btn"><span>Copy link</span></button>
+      <button type="button" class="btn btn-outline" id="save-btn"><span>Save image</span></button>
+      <button type="button" class="btn btn-ink again" id="again-btn"><span>Draw again</span></button>
+    </div>
+    <p class="share-note" id="share-note" aria-live="polite"></p>
+
+    <div class="result-cta">
+      <a href="https://unfilteredaisociety.com/" class="btn btn-pink"><span>Start the free 7-Day Rebel Brain Reset</span></a>
+      <small>Free email challenge. Show up, get the loot.</small>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="oracle-why wrap">
+    <p class="label eyebrow">Why this isn't just a party trick</p>
+    <p>Everyone else hands you prompts. The Brain-State System tells you <span class="marker">which AI for this brain, right now.</span> Feral builds. Froggy designs. Foggy coworks. Fried just talks. Same Claude, four doors. The card picks for you. Your brain picks for real.</p>
+    <a href="/#adhd" class="btn btn-outline"><span>See the full method</span></a>
+  </section>
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="wrap">
+    <img src="/images/home/logo.png" alt="Inspired Spitfire" width="445" height="193" loading="lazy">
+    <span>© 2026 Inspired Spitfire LLC. All rights reserved.</span>
+  </div>
+</footer>
+
+<canvas id="share-canvas" width="1080" height="1080" hidden aria-hidden="true"></canvas>
+
+<script>
+  const nav = document.getElementById('nav'), navBtn = nav.querySelector('.nav-toggle');
+  navBtn.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    navBtn.setAttribute('aria-expanded', String(open));
+  });
+  nav.querySelectorAll('.nav-links a').forEach(a => a.addEventListener('click', () => {
+    nav.classList.remove('open'); navBtn.setAttribute('aria-expanded', 'false');
+  }));
+</script>
+<script src="/oracle/oracle.js" defer></script>
+</body>
+</html>

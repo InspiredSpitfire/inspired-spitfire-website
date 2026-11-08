@@ -7,7 +7,7 @@ redirects = []
   [functions."*"]
 
 [build]
-publish = "/Users/amandawoodin/Desktop/portfolio-site"
+publish = "."
 publishOrigin = "default"
 
   [build.environment]
