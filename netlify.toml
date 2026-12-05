@@ -1,6 +1,5 @@
 plugins = []
 headers = []
-redirects = []
 
 [functions]
 
@@ -23,3 +22,15 @@ publishOrigin = "default"
     [build.processing.js]
 
   [build.services]
+# Blog lives on Substack. The homepage reads the feed through this same-origin proxy.
+[[redirects]]
+  from = "/blog/feed"
+  to = "https://inspiredspitfire.substack.com/feed"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/blog"
+  to = "https://inspiredspitfire.substack.com/"
+  status = 302
+  force = true
