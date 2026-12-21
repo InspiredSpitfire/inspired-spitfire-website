@@ -1,0 +1,58 @@
+/* Inspired Spitfire — /review/ (uses the tokens and base classes from /home.css) */
+.rv-back{font-size:13px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;padding:12px 0}
+.rv-back:hover{color:var(--aqua)}
+
+.rv{padding:64px var(--gutter) 112px;display:flex;flex-wrap:wrap;gap:56px 72px;align-items:flex-start}
+.rv-intro{flex:1 1 360px;min-width:0;display:flex;flex-direction:column;gap:20px}
+.rv-intro h1{font-size:clamp(48px,6.4vw,92px);line-height:.92}
+.rv-intro .hot{color:var(--volt)}
+.rv-lede{margin:0;font-size:20px;color:var(--body);max-width:30ch}
+.rv-promise{margin:0;font-size:24px;color:var(--femme);transform:rotate(-1.5deg);transform-origin:left}
+
+.rv-form{flex:1.4 1 480px;min-width:0;background:var(--card);border:2px solid var(--paper);box-shadow:12px 12px 0 var(--aqua);padding:36px;display:flex;flex-direction:column;gap:28px}
+.rv-trap{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.rv-row{display:flex;flex-wrap:wrap;gap:28px 20px}
+.rv-row .rv-field{flex:1 1 220px}
+.rv-field{display:flex;flex-direction:column;gap:10px;min-width:0;margin:0;padding:0;border:0}
+.rv-field>label,.rv-set legend{font-size:15px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--paper);padding:0}
+.rv-set legend{margin-bottom:10px}
+.rv-opt{font-weight:600;letter-spacing:.04em;text-transform:none;color:var(--muted);font-size:14px;margin-left:6px}
+.rv-hint{margin:0;font-size:15px;color:var(--muted)}
+
+.rv-form input[type=text],.rv-form input[type=email],.rv-form select,.rv-form textarea{
+  width:100%;font:inherit;font-size:17px;color:var(--paper);background:var(--ink);border:2px solid var(--rule);border-radius:0;padding:14px 16px;appearance:none;-webkit-appearance:none}
+.rv-form textarea{resize:vertical;min-height:120px;line-height:1.5}
+.rv-form select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23efefea' stroke-width='2'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;padding-right:44px}
+.rv-form input:hover,.rv-form select:hover,.rv-form textarea:hover{border-color:var(--muted)}
+.rv-form input:focus-visible,.rv-form select:focus-visible,.rv-form textarea:focus-visible{outline:3px solid var(--aqua);outline-offset:2px;border-color:var(--aqua)}
+
+.rv-chips,.rv-choices{display:flex;flex-wrap:wrap;gap:12px}
+.rv-choices{flex-direction:column}
+.rv-chips label,.rv-choices label{position:relative;cursor:pointer}
+.rv-chips input,.rv-choices input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.rv-chips span{display:grid;place-items:center;width:52px;height:52px;border:2px solid var(--rule);font-weight:800;font-size:18px;background:var(--ink)}
+.rv-choices span{display:block;border:2px solid var(--rule);padding:14px 16px 14px 48px;font-size:17px;background:var(--ink);position:relative}
+.rv-choices span::before{content:"";position:absolute;left:16px;top:50%;width:18px;height:18px;margin-top:-9px;border:2px solid var(--muted);border-radius:50%}
+.rv-chips label:hover span,.rv-choices label:hover span{border-color:var(--muted)}
+.rv-chips input:checked+span{background:var(--volt);border-color:var(--volt);color:var(--ink)}
+.rv-choices input:checked+span{border-color:var(--volt)}
+.rv-choices input:checked+span::before{border-color:var(--volt);background:var(--volt);box-shadow:inset 0 0 0 3px var(--ink)}
+.rv-chips input:focus-visible+span,.rv-choices input:focus-visible+span{outline:3px solid var(--aqua);outline-offset:2px}
+
+.rv-send{display:flex;flex-wrap:wrap;gap:20px 28px;align-items:center;padding-top:4px}
+.rv-send .btn{border:0;cursor:pointer;font-family:inherit}
+.rv-note{color:var(--muted)}
+
+/* thank-you */
+.rv-thanks{padding:96px var(--gutter) 128px;display:flex;flex-direction:column;gap:24px;align-items:flex-start}
+.rv-thanks h1{font-size:clamp(52px,8vw,112px);line-height:.92}
+.rv-thanks .hot{color:var(--volt)}
+.rv-thanks p:not(.label){margin:0;font-size:20px;color:var(--body);max-width:40ch}
+.rv-thanks .rv-promise{color:var(--femme);font-size:26px}
+
+@media (max-width:720px){
+  .rv{padding:40px 20px 80px;gap:40px}
+  .review-page .site-header{padding:0 20px}
+  .rv-form{padding:24px 20px;box-shadow:8px 8px 0 var(--aqua)}
+  .rv-thanks{padding:64px 20px 96px}
+}

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leave a Review — Inspired Spitfire</title>
+<meta name="description" content="Took a workshop, a masterclass or a toolkit from Inspired Spitfire? Leave a review. Two minutes, and you choose whether it gets shared.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gugi&family=Archivo:wght@400;600;800&family=Permanent+Marker&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="/images/home/logo.png">
+<link rel="stylesheet" href="/home.css">
+<link rel="stylesheet" href="/review/review.css">
+</head>
+<body class="review-page">
+
+<header class="site-header">
+  <nav class="nav wrap" aria-label="Primary">
+    <a href="/" class="nav-logo"><img src="/images/home/logo.png" alt="Inspired Spitfire" width="445" height="193"></a>
+    <a href="/" class="rv-back">Back to the site</a>
+  </nav>
+</header>
+
+<main class="rv wrap">
+  <div class="rv-intro">
+    <p class="label eyebrow">Reviews</p>
+    <h1 class="display">Leave a <span class="hot">review</span></h1>
+    <p class="rv-lede">Took a workshop, sat through a masterclass, grabbed a toolkit? Say what it did for you. Two minutes, tops.</p>
+    <p class="marker rv-promise">You pick whether it gets shared.</p>
+  </div>
+
+  <form class="rv-form" name="review" method="POST" action="/review/thanks/" data-netlify="true" netlify-honeypot="bot-field">
+    <input type="hidden" name="subject" value="New review on inspiredspitfire.com">
+    <p class="rv-trap" aria-hidden="true"><label>Leave this one empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+
+    <div class="rv-row">
+      <div class="rv-field">
+        <label for="rv-name">First name</label>
+        <input id="rv-name" name="first-name" type="text" autocomplete="given-name" required maxlength="60">
+      </div>
+      <div class="rv-field">
+        <label for="rv-email">Email <span class="rv-opt">optional</span></label>
+        <input id="rv-email" name="email" type="email" autocomplete="email" maxlength="120">
+      </div>
+    </div>
+
+    <div class="rv-field">
+      <label for="rv-what">What did you take or buy?</label>
+      <select id="rv-what" name="what" required>
+        <option value="" selected disabled>Pick one</option>
+        <option>Claude Masterclass</option>
+        <option>A live workshop</option>
+        <option>ADHD x AI Toolkit</option>
+        <option>ADHD x AI Vault on Substack</option>
+        <option>A Claude plugin (Off My Plate and friends)</option>
+        <option>1:1 or client work</option>
+        <option>Something else</option>
+      </select>
+    </div>
+
+    <div class="rv-field">
+      <label for="rv-change">What can you do now that you couldn't before?</label>
+      <p class="rv-hint" id="rv-change-hint">One real thing beats ten nice ones. "I finally set up Claude Code" is perfect.</p>
+      <textarea id="rv-change" name="what-changed" rows="5" required maxlength="1500" aria-describedby="rv-change-hint"></textarea>
+    </div>
+
+    <div class="rv-field">
+      <label for="rv-more">Anything else? <span class="rv-opt">optional</span></label>
+      <textarea id="rv-more" name="anything-else" rows="3" maxlength="1500"></textarea>
+    </div>
+
+    <fieldset class="rv-field rv-set">
+      <legend>Stars <span class="rv-opt">optional</span></legend>
+      <div class="rv-chips">
+        <label><input type="radio" name="stars" value="5"><span>5</span></label>
+        <label><input type="radio" name="stars" value="4"><span>4</span></label>
+        <label><input type="radio" name="stars" value="3"><span>3</span></label>
+        <label><input type="radio" name="stars" value="2"><span>2</span></label>
+        <label><input type="radio" name="stars" value="1"><span>1</span></label>
+      </div>
+    </fieldset>
+
+    <fieldset class="rv-field rv-set">
+      <legend>Okay to share this?</legend>
+      <div class="rv-choices">
+        <label><input type="radio" name="permission" value="Yes, with my first name" required><span>Yes, with my first name</span></label>
+        <label><input type="radio" name="permission" value="Yes, but anonymous"><span>Yes, but keep me anonymous</span></label>
+        <label><input type="radio" name="permission" value="No, private"><span>No, this one's just for you</span></label>
+      </div>
+    </fieldset>
+
+    <div class="rv-send">
+      <button type="submit" class="btn btn-volt"><span>Send it</span></button>
+      <p class="label rv-note">No account. No login. Just go.</p>
+    </div>
+  </form>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <img src="/images/home/logo.png" alt="Inspired Spitfire" width="445" height="193" loading="lazy">
+    <span>© 2026 Inspired Spitfire LLC. All rights reserved.</span>
+  </div>
+</footer>
+
+</body>
+</html>
