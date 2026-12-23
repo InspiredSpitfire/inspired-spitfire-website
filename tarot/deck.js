@@ -1,13 +1,13 @@
 /* Brain-State Tarot — deck data. Every card carries a traditional name and a brand name.
-   Suits: Wands = Feral (pink), Swords = Froggy (ice), Cups = Foggy (purple), Pentacles = Fried (blue). */
+   Suits: Wands = Feral (yellow), Swords = Froggy (aqua), Cups = Foggy (steel), Pentacles = Fried (orange). */
 window.TAROT_DECK = (function () {
   'use strict';
 
   var SUITS = {
-    feral:  { trad: 'Wands',     brand: 'Feral',  color: '#ff0073', text: '#ff0073', mood: 'Hyperfocused. Electric.',   model: 'Fable',  ask: 'Build it.',  element: 'Fire' },
-    froggy: { trad: 'Swords',    brand: 'Froggy', color: '#00ffda', text: '#00ffda', mood: 'Restless. Leaping.',        model: 'Opus',   ask: 'Design it.', element: 'Air' },
-    foggy:  { trad: 'Cups',      brand: 'Foggy',  color: '#7129ff', text: '#a98bff', mood: 'Low bandwidth. Scattered.', model: 'Sonnet', ask: 'Cowork it.', element: 'Water' },
-    fried:  { trad: 'Pentacles', brand: 'Fried',  color: '#002dff', text: '#f5eed1', mood: 'Depleted. Post-burnout.',   model: 'Haiku',  ask: 'Just talk.', element: 'Earth' }
+    feral:  { trad: 'Wands',     brand: 'Feral',  color: '#f0ee3c', text: '#f0ee3c', mood: 'Hyperfocused. Electric.',   model: 'Fable',  ask: 'Build it.',  element: 'Fire' },
+    froggy: { trad: 'Swords',    brand: 'Froggy', color: '#85ced1', text: '#85ced1', mood: 'Restless. Leaping.',        model: 'Opus',   ask: 'Design it.', element: 'Air' },
+    foggy:  { trad: 'Cups',      brand: 'Foggy',  color: '#a9b0b6', text: '#a9b0b6', mood: 'Low bandwidth. Scattered.', model: 'Sonnet', ask: 'Cowork it.', element: 'Water' },
+    fried:  { trad: 'Pentacles', brand: 'Fried',  color: '#d97757', text: '#d97757', mood: 'Depleted. Post-burnout.',   model: 'Haiku',  ask: 'Just talk.', element: 'Earth' }
   };
 
   var ROMAN = ['0', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII', 'XIX', 'XX', 'XXI'];

@@ -2,11 +2,11 @@
 (function () {
   'use strict';
 
-  var PALETTE = { ink: '#0b0a0f', card: '#15121b', rule: '#2a2433', champ: '#f5eed1', body: '#d9cfd9', muted: '#b9aebc', faint: '#8d8190', pink: '#ff0073', ice: '#00ffda', purple: '#7129ff', blue: '#002dff', purpleText: '#a98bff' };
+  var PALETTE = { ink: '#08070a', card: '#141317', rule: '#2b2b2e', paper: '#efefea', body: '#d6d6d0', muted: '#abaca6', faint: '#80817b', volt: '#f0ee3c', aqua: '#85ced1', steel: '#a9b0b6', orange: '#d97757', femme: '#ff0073' };
 
   var STATES = {
     feral: {
-      name: 'Feral', mood: 'Hyperfocused. Electric.', accent: PALETTE.pink, splat: PALETTE.pink,
+      name: 'Feral', mood: 'Hyperfocused. Electric.', accent: PALETTE.volt, splat: PALETTE.volt,
       model: 'Fable', ask: 'Build it.', door: 'Claude Code, its own door.',
       fortunes: [
         ['You will start three projects before lunch and finish the one nobody asked for.', 'It will be the best thing you make all year.'],
@@ -16,7 +16,7 @@
       ]
     },
     froggy: {
-      name: 'Froggy', mood: 'Restless. Leaping.', accent: PALETTE.ice, splat: PALETTE.ice,
+      name: 'Froggy', mood: 'Restless. Leaping.', accent: PALETTE.aqua, splat: PALETTE.aqua,
       model: 'Opus', ask: 'Design it.', door: 'Boards, mockups, three versions.',
       fortunes: [
         ['You will have eleven brilliant ideas before 10 a.m.', 'Write them down. You will remember none of them.'],
@@ -26,7 +26,7 @@
       ]
     },
     foggy: {
-      name: 'Foggy', mood: 'Low bandwidth. Scattered.', accent: PALETTE.purpleText, splat: PALETTE.purple,
+      name: 'Foggy', mood: 'Low bandwidth. Scattered.', accent: PALETTE.steel, splat: PALETTE.steel,
       model: 'Sonnet', ask: 'Cowork it.', door: 'Hand it your files and your screen.',
       fortunes: [
         ['Today is not a build day. It is a hand-it-your-files-and-nod day.', 'That still counts. It counts double, actually.'],
@@ -36,7 +36,7 @@
       ]
     },
     fried: {
-      name: 'Fried', mood: 'Depleted. Post-burnout.', accent: PALETTE.champ, splat: PALETTE.blue,
+      name: 'Fried', mood: 'Depleted. Post-burnout.', accent: PALETTE.orange, splat: PALETTE.orange,
       model: 'Haiku', ask: 'Just talk.', door: 'One question. Take the answer. Close it.',
       fortunes: [
         ['You have already done enough today.', 'Yes, even if enough was one email and a nap.'],
@@ -47,7 +47,7 @@
     }
   };
   var OG = {
-    name: 'Pick a card', nameSize: 150, mood: 'Feral. Froggy. Foggy. Fried.', accent: PALETTE.pink, splat: PALETTE.ice,
+    name: 'Pick a card', nameSize: 150, mood: 'Feral. Froggy. Foggy. Fried.', accent: PALETTE.volt, splat: PALETTE.aqua,
     model: 'Four models', ask: 'One Claude.', kicker: 'T H E   B R A I N - S T A T E   O R A C L E',
     fortunes: [['Four brain states. Four cards. One of them knows what kind of day you are having.', 'Flip one. Share it. Blame the oracle.']]
   };
@@ -56,7 +56,7 @@
     var key = location.hash.replace('#', '').toLowerCase();
     return ORDER.indexOf(key) >= 0 ? key : (key ? 'invalid' : '');
   }
-  var BACK_SHADOWS = [PALETTE.pink, PALETTE.ice, PALETTE.purple, PALETTE.pink];
+  var BACK_SHADOWS = [PALETTE.volt, PALETTE.aqua, PALETTE.steel, PALETTE.orange];
 
   var deck = document.getElementById('deck');
   var hint = document.getElementById('deck-hint');
@@ -104,7 +104,7 @@
           '<div class="face back">' +
             '<span class="label">Brain-State Oracle</span>' +
             '<span class="q" aria-hidden="true">?</span>' +
-            '<svg class="back-splat" aria-hidden="true" viewBox="0 0 200 200"><g fill="#f5eed1"><circle cx="100" cy="100" r="60"/><circle cx="30" cy="70" r="12"/><circle cx="170" cy="50" r="9"/><circle cx="60" cy="170" r="7"/></g></svg>' +
+            '<svg class="back-splat" aria-hidden="true" viewBox="0 0 200 200"><g fill="#efefea"><circle cx="100" cy="100" r="60"/><circle cx="30" cy="70" r="12"/><circle cx="170" cy="50" r="9"/><circle cx="60" cy="170" r="7"/></g></svg>' +
             '<span class="pick" aria-hidden="true">pick me</span>' +
           '</div>' +
           '<div class="face front" aria-hidden="true">' +
@@ -309,14 +309,14 @@
       ctx.clearRect(0, 0, W, H);
       ctx.fillStyle = PALETTE.ink; ctx.fillRect(0, 0, W, H);
       splat(ctx, 930, 150, 170, st.splat, .85);
-      splat(ctx, 120, 980, 130, PALETTE.ice, .35);
+      splat(ctx, 120, 980, 130, PALETTE.aqua, .35);
 
       /* sticker card */
       var cx = 90, cy = 150, cw = 900, ch = 780;
       ctx.save(); ctx.translate(W / 2, H / 2); ctx.rotate(-1.2 * Math.PI / 180); ctx.translate(-W / 2, -H / 2);
       ctx.fillStyle = st.accent; ctx.fillRect(cx + 14, cy + 14, cw, ch);
       ctx.fillStyle = PALETTE.card; ctx.fillRect(cx, cy, cw, ch);
-      ctx.lineWidth = 4; ctx.strokeStyle = PALETTE.champ; ctx.strokeRect(cx, cy, cw, ch);
+      ctx.lineWidth = 4; ctx.strokeStyle = PALETTE.paper; ctx.strokeRect(cx, cy, cw, ch);
 
       var x = cx + 56, y = cy + 90;
       ctx.textBaseline = 'alphabetic';
@@ -333,7 +333,7 @@
       y += 70;
       ctx.font = '600 38px ' + SANS;
       var maxW = cw - 112, lines = [];
-      wrapLines(ctx, fortune[0], maxW).forEach(function (l) { lines.push([l, PALETTE.champ]); });
+      wrapLines(ctx, fortune[0], maxW).forEach(function (l) { lines.push([l, PALETTE.paper]); });
       wrapLines(ctx, fortune[1], maxW).forEach(function (l) { lines.push([l, PALETTE.muted]); });
       lines.forEach(function (l) { ctx.fillStyle = l[1]; ctx.fillText(l[0], x, y); y += 50; });
 
@@ -341,18 +341,18 @@
       var ry = cy + ch - 150;
       ctx.strokeStyle = PALETTE.rule; ctx.lineWidth = 2;
       ctx.beginPath(); ctx.moveTo(x, ry - 60); ctx.lineTo(cx + cw - 56, ry - 60); ctx.stroke();
-      ctx.fillStyle = PALETTE.ice; ctx.font = '800 20px ' + SANS;
+      ctx.fillStyle = PALETTE.aqua; ctx.font = '800 20px ' + SANS;
       ctx.fillText('Y O U R   C L A U D E   T O D A Y', x, ry - 10);
       ctx.fillText('H O W   Y O U   A S K', x + 440, ry - 10);
-      cut(st.model.toUpperCase(), 56, x, ry + 56, PALETTE.champ, 400);
-      cut(st.ask.toUpperCase(), 56, x + 440, ry + 56, PALETTE.champ, 340);
+      cut(st.model.toUpperCase(), 56, x, ry + 56, PALETTE.paper, 400);
+      cut(st.ask.toUpperCase(), 56, x + 440, ry + 56, PALETTE.paper, 340);
       ctx.restore();
 
       /* sticker */
       ctx.save(); ctx.translate(820, 158); ctx.rotate(7 * Math.PI / 180);
       ctx.font = '400 30px ' + MARKER;
       var sw = ctx.measureText('AI the ADHD Way\u2122').width + 44;
-      ctx.fillStyle = PALETTE.ice; ctx.fillRect(-sw / 2, -30, sw, 60);
+      ctx.fillStyle = PALETTE.aqua; ctx.fillRect(-sw / 2, -30, sw, 60);
       ctx.fillStyle = PALETTE.ink; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
       ctx.fillText('AI the ADHD Way\u2122', 0, 2);
       ctx.restore();
@@ -361,7 +361,7 @@
       ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
       ctx.fillStyle = PALETTE.faint; ctx.font = '800 22px ' + SANS;
       ctx.fillText('I N S P I R E D S P I T F I R E . C O M / O R A C L E', 90, 1010);
-      ctx.textAlign = 'right'; ctx.fillStyle = PALETTE.pink;
+      ctx.textAlign = 'right'; ctx.fillStyle = PALETTE.femme;
       ctx.fillText('S H E   R E B E L S', 990, 1010);
       ctx.textAlign = 'left';
 

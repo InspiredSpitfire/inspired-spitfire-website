@@ -4,7 +4,7 @@
   var DECK = window.TAROT_DECK, ART = window.TAROT_ART;
   var cards = DECK.cards, SUITS = DECK.suits;
   var STATE_BY_ACCENT = { pink: 'feral', ice: 'froggy', purple: 'foggy', blue: 'fried', feral: 'feral', froggy: 'froggy', foggy: 'foggy', fried: 'fried' };
-  var TEXT_COLOR = { feral: '#ff0073', froggy: '#00ffda', foggy: '#a98bff', fried: '#f5eed1' };
+  var TEXT_COLOR = { feral: '#f0ee3c', froggy: '#85ced1', foggy: '#a9b0b6', fried: '#d97757' };
 
   var grid = document.getElementById('grid'), spread = document.getElementById('spread'), hint = document.getElementById('draw-hint');
   var dlg = document.getElementById('card-dialog'), dlgArt = document.getElementById('dlg-art'), note = document.getElementById('share-note');
